@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CRISPALA premium banana chips — The Ultimate Crunch.">
+  <title>CRISPALA — The Ultimate Crunch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top">CRISPALA<span>BANANA CHIPS</span></a>
+    <nav><a href="#collection">Collection</a><a href="#standard">Our standard</a><a href="#contact">Contact</a></nav>
+    <button class="cart-toggle" id="open-cart" aria-label="Open cart">Bag <span id="cart-count">0</span></button>
+  </header>
+  <main>
+    <section id="top" class="hero">
+      <div class="hero-copy"><p class="eyebrow">PREMIUM BANANA CHIPS / INDIA</p><h1>CRISP<br><em>WITHOUT</em><br>COMPROMISE.</h1><div class="hero-action"><a class="button gold" href="#collection">Explore the jar <b>↘</b></a><p>The ultimate crunch, packed beautifully.</p></div></div>
+      <div class="hero-product"><div class="orbit"></div><img src="assets/peri-peri.png" alt="CRISPALA Peri Peri banana chips packaging"></div>
+      <div class="hero-meta"><span>85G / NET WEIGHT</span><span>500ML / PET JAR</span><span>UPI & COD</span><span>SHIPS ACROSS INDIA</span></div>
+    </section>
+    <section id="collection" class="collection"><div class="intro"><p class="eyebrow">THE COLLECTION / 2026</p><h2>Two distinct<br><em>expressions</em> of crunch.</h2></div><div class="cards">
+      <article class="card"><div class="card-image peri"><span>01</span><img src="assets/peri-peri.png" alt="Peri Peri packaging"></div><div class="card-info"><p>CRISPALA / 85G</p><div class="title-row"><h3>Peri Peri</h3><strong>₹199</strong></div><small>Sunlit heat. A slow, satisfying finish.</small><button class="button dark add" data-id="peri-peri" data-name="Peri Peri">Add to bag <b>↗</b></button></div></article>
+      <article class="card offset"><div class="card-image pepper"><span>02</span><img src="assets/black-pepper.png" alt="Black Pepper packaging"></div><div class="card-info"><p>CRISPALA / 85G</p><div class="title-row"><h3>Black Pepper</h3><strong>₹199</strong></div><small>Deep spice. An elegant, peppery bite.</small><button class="button dark add" data-id="black-pepper" data-name="Black Pepper">Add to bag <b>↗</b></button></div></article>
+    </div></section>
+    <section id="standard" class="standard"><p class="eyebrow">THE CRISPALA STANDARD</p><div><h2>A better snack<br>starts with <em>clarity.</em></h2><p class="standard-copy">No clutter. No confusion. Just carefully cut banana chips, bright flavour, and packaging designed to make the quality visible.</p><div class="stats"><div><b>85G</b><span>Measured portion</span></div><div><b>500ML</b><span>Clear PET jar</span></div><div><b>02</b><span>Bold flavours</span></div></div></div></section>
+    <section id="contact" class="contact"><div><p class="eyebrow">CRISPALA / STAY IN TOUCH</p><h2>Have a<br><em>crunch question?</em></h2></div><div class="contact-links"><a href="mailto:crispala873@gmail.com">crispala873@gmail.com</a><a href="tel:+918902027484">+91 8902027484</a></div></section>
+  </main>
+  <footer>© 2026 CRISPALA — THE ULTIMATE CRUNCH</footer>
+  <aside class="cart" id="cart" aria-hidden="true"><div class="cart-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>The good stuff.</h2></div><button id="close-cart" aria-label="Close cart">×</button></div><div id="cart-items" class="cart-items"><p class="empty">Your bag is waiting.</p></div><div class="cart-footer"><div><span>Subtotal</span><strong id="cart-total">₹0</strong></div><small>Shipping and COD handling are calculated at checkout.</small><button id="checkout" class="button dark">Proceed to checkout <b>↗</b></button><p id="checkout-note"></p></div></aside><div class="backdrop" id="backdrop"></div>
+  <script src="script.js"></script>
+</body>
+</html>

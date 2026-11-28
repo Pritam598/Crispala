@@ -1,1 +1,0 @@
-import type {Metadata} from "next";import "./globals.css";import "./luxury.css";export const metadata:Metadata={title:"CRISPALA | The Ultimate Crunch",description:"Premium banana chips"};export default function Layout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
