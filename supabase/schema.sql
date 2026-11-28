@@ -23,6 +23,10 @@ create table if not exists public.orders (
   awb_code text,
   courier_name text,
   tracking_url text,
+  razorpay_order_id text unique,
+  razorpay_payment_id text unique,
+  shipment_id text unique,
+  shipping_address jsonb,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
