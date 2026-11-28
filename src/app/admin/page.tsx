@@ -1,2 +1,1 @@
-import { AdminDashboard } from "@/components/dashboard";
-export default function Admin(){ return <AdminDashboard/>; }
+import { Portal } from "@/components/portal"; export default function Page(){return <Portal kind="admin"/>}

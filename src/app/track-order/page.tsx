@@ -1,2 +1,1 @@
-import { Tracking } from "@/components/tracking";
-export default function TrackOrder(){ return <Tracking/>; }
+import { Portal } from "@/components/portal"; export default function Page(){return <Portal kind="track"/>}
